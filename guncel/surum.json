@@ -1,10 +1,10 @@
 {
  "bicim": 1,
- "surum": "1.14.1",
+ "surum": "1.15.0",
  "notlar": [
-  "Kaya duvarına yaklaşınca dipte görünen yırtık düzeltildi: haritadaki bütün kaya dipleri, tünel tavanları ve duvar köşeleri kapatıldı",
-  "Tüfeğin kayışı artık koyu; karanlıkta mavi bir çizgi gibi parlamıyor",
-  "1.14.0: komandonun kıyafeti ve hareketleri baştan yapıldı"
+  "Telefonu daha az yoran görüntü: el feneri, deniz ve gökyüzünün hesabı hafifletildi",
+  "Yağmurda ve fener açıkken ekran kartının işi azaldı",
+  "1.14.1: kaya diplerindeki yırtıklar kapatıldı, tüfeğin kayışı karanlıkta parlamıyor"
  ],
  "apk": "",
  "tabanlar": {
@@ -26,17 +26,22 @@
      "ad": "yama-1.8.1-1.14.1-e9f727f3.pck",
      "boyut": 18793652,
      "sha256": "e9f727f3ca4cba17b5cf6d47a0e4c75d7eeb510bef3a662b71eba968d6c2b711"
+    },
+    {
+     "ad": "yama-1.14.1-1.15.0-054f2143.pck",
+     "boyut": 4921044,
+     "sha256": "054f21436ac82da83391eef6fd990da2cc11c9f70d48e92c3fae264179e9a142"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.14.1",
+   "surum": "1.15.0",
    "notlar": [
-    "Kaya duvarına yaklaşınca dipte görünen yırtık düzeltildi: haritadaki bütün kaya dipleri, tünel tavanları ve duvar köşeleri kapatıldı",
-    "Tüfeğin kayışı artık koyu; karanlıkta mavi bir çizgi gibi parlamıyor",
-    "1.14.0: komandonun kıyafeti ve hareketleri baştan yapıldı"
+    "Ekran kartını daha az yoran görüntü: el feneri, deniz ve gökyüzünün hesabı hafifletildi",
+    "Yağmurda ve fener açıkken ekran kartının işi azaldı",
+    "1.14.1: kaya diplerindeki yırtıklar kapatıldı, tüfeğin kayışı karanlıkta parlamıyor"
    ],
    "apk": "",
    "tabanlar": {
@@ -58,6 +63,11 @@
        "ad": "yama-win-1.13.0-1.14.1-d0f977ac.pck",
        "boyut": 6363052,
        "sha256": "d0f977ac0021ecf97ce76deaf25114d4f566bf6df72a0261fb1699683e6162fa"
+      },
+      {
+       "ad": "yama-win-1.14.1-1.15.0-a2870658.pck",
+       "boyut": 4915332,
+       "sha256": "a2870658a2819d0bec637b1c3a45bf5782c8b8459a6a94ea0d79d498ae587a1c"
       }
      ]
     }
