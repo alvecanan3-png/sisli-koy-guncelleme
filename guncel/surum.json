@@ -1,10 +1,10 @@
 {
  "bicim": 1,
- "surum": "1.15.0",
+ "surum": "1.16.0",
  "notlar": [
-  "Telefonu daha az yoran görüntü: el feneri, deniz ve gökyüzünün hesabı hafifletildi",
-  "Yağmurda ve fener açıkken ekran kartının işi azaldı",
-  "1.14.1: kaya diplerindeki yırtıklar kapatıldı, tüfeğin kayışı karanlıkta parlamıyor"
+  "Pencereden içeri girilir: camsız pencerenin önünde Zıpla ya da el düğmesine dokun",
+  "Komando silahı daha sağlam tutar: duvar dibinde namlu kalkar, koşarken daha az sallanır, seri sonrası nişana döner",
+  "Siper kenarında nişan alınca gövde açık yana yaslanır"
  ],
  "apk": "",
  "tabanlar": {
@@ -31,17 +31,22 @@
      "ad": "yama-1.14.1-1.15.0-054f2143.pck",
      "boyut": 4921044,
      "sha256": "054f21436ac82da83391eef6fd990da2cc11c9f70d48e92c3fae264179e9a142"
+    },
+    {
+     "ad": "yama-1.15.0-1.16.0-568978a5.pck",
+     "boyut": 222768,
+     "sha256": "568978a5374620670887efb495c4fc7b9f89bd40a428e04e0beda1da019bb08d"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.15.0",
+   "surum": "1.16.0",
    "notlar": [
-    "Ekran kartını daha az yoran görüntü: el feneri, deniz ve gökyüzünün hesabı hafifletildi",
-    "Yağmurda ve fener açıkken ekran kartının işi azaldı",
-    "1.14.1: kaya diplerindeki yırtıklar kapatıldı, tüfeğin kayışı karanlıkta parlamıyor"
+    "Pencereden içeri girilir: camsız pencerenin önünde Boşluk ya da E",
+    "Komando silahı daha sağlam tutar: duvar dibinde namlu kalkar, koşarken daha az sallanır, seri sonrası nişana döner",
+    "Siper kenarında nişan alınca gövde açık yana yaslanır"
    ],
    "apk": "",
    "tabanlar": {
@@ -68,6 +73,11 @@
        "ad": "yama-win-1.14.1-1.15.0-a2870658.pck",
        "boyut": 4915332,
        "sha256": "a2870658a2819d0bec637b1c3a45bf5782c8b8459a6a94ea0d79d498ae587a1c"
+      },
+      {
+       "ad": "yama-win-1.15.0-1.16.0-568978a5.pck",
+       "boyut": 222768,
+       "sha256": "568978a5374620670887efb495c4fc7b9f89bd40a428e04e0beda1da019bb08d"
       }
      ]
     }
