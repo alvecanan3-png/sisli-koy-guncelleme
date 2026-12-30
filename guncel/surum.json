@@ -1,0 +1,67 @@
+{
+ "bicim": 1,
+ "surum": "1.14.1",
+ "notlar": [
+  "Kaya duvarına yaklaşınca dipte görünen yırtık düzeltildi: haritadaki bütün kaya dipleri, tünel tavanları ve duvar köşeleri kapatıldı",
+  "Tüfeğin kayışı artık koyu; karanlıkta mavi bir çizgi gibi parlamıyor",
+  "1.14.0: komandonun kıyafeti ve hareketleri baştan yapıldı"
+ ],
+ "apk": "",
+ "tabanlar": {
+  "1.8.1": {
+   "paketler": [
+    {
+     "ad": "doku-9ce121c2.pck",
+     "boyut": 223703544,
+     "sha256": "9ce121c2a2267988390b6d9cb0cf7bc6750146ffe88b2920b44968f7724e7412",
+     "bolum": 50331648
+    },
+    {
+     "ad": "komando-08c46563.pck",
+     "boyut": 91230292,
+     "sha256": "08c46563ecbc4faaa3e342081ea04bd01d73be02e6bd7f1ed14ef3e9de5a0114",
+     "bolum": 50331648
+    },
+    {
+     "ad": "yama-1.8.1-1.14.1-e9f727f3.pck",
+     "boyut": 18793652,
+     "sha256": "e9f727f3ca4cba17b5cf6d47a0e4c75d7eeb510bef3a662b71eba968d6c2b711"
+    }
+   ]
+  }
+ },
+ "platformlar": {
+  "windows": {
+   "surum": "1.14.1",
+   "notlar": [
+    "Kaya duvarına yaklaşınca dipte görünen yırtık düzeltildi: haritadaki bütün kaya dipleri, tünel tavanları ve duvar köşeleri kapatıldı",
+    "Tüfeğin kayışı artık koyu; karanlıkta mavi bir çizgi gibi parlamıyor",
+    "1.14.0: komandonun kıyafeti ve hareketleri baştan yapıldı"
+   ],
+   "apk": "",
+   "tabanlar": {
+    "1.13.0": {
+     "paketler": [
+      {
+       "ad": "doku-win-f583130a.pck",
+       "boyut": 178960684,
+       "sha256": "f583130afc164f06c033098870725f470c1a86881dc766e7468403b25a4f232b",
+       "bolum": 50331648
+      },
+      {
+       "ad": "komando-win-9cff9ef0.pck",
+       "boyut": 112204504,
+       "sha256": "9cff9ef07c924184e549aa48c2ee9761f68b633685fecaa0d0f38fd963789866",
+       "bolum": 50331648
+      },
+      {
+       "ad": "yama-win-1.13.0-1.14.1-d0f977ac.pck",
+       "boyut": 6363052,
+       "sha256": "d0f977ac0021ecf97ce76deaf25114d4f566bf6df72a0261fb1699683e6162fa"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
