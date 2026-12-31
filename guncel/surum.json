@@ -1,10 +1,10 @@
 {
  "bicim": 1,
- "surum": "1.16.0",
+ "surum": "1.16.1",
  "notlar": [
+  "İkmal dolaplarının arkası artık boş değil: gerçek metal arka duvar eklendi",
   "Pencereden içeri girilir: camsız pencerenin önünde Zıpla ya da el düğmesine dokun",
-  "Komando silahı daha sağlam tutar: duvar dibinde namlu kalkar, koşarken daha az sallanır, seri sonrası nişana döner",
-  "Siper kenarında nişan alınca gövde açık yana yaslanır"
+  "Komando silahı daha sağlam tutar: duvar dibinde namlu kalkar, koşarken daha az sallanır, seri sonrası nişana döner"
  ],
  "apk": "",
  "tabanlar": {
@@ -36,17 +36,22 @@
      "ad": "yama-1.15.0-1.16.0-568978a5.pck",
      "boyut": 222768,
      "sha256": "568978a5374620670887efb495c4fc7b9f89bd40a428e04e0beda1da019bb08d"
+    },
+    {
+     "ad": "yama-1.16.0-1.16.1-12a6692e.pck",
+     "boyut": 152244,
+     "sha256": "12a6692e964626ffd8f7e62a8a843932dd2bd98b42755df9ef5c238f26ef2d0f"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.16.0",
+   "surum": "1.16.1",
    "notlar": [
+    "İkmal dolaplarının arkası artık boş değil: gerçek metal arka duvar eklendi",
     "Pencereden içeri girilir: camsız pencerenin önünde Boşluk ya da E",
-    "Komando silahı daha sağlam tutar: duvar dibinde namlu kalkar, koşarken daha az sallanır, seri sonrası nişana döner",
-    "Siper kenarında nişan alınca gövde açık yana yaslanır"
+    "Komando silahı daha sağlam tutar: duvar dibinde namlu kalkar, koşarken daha az sallanır, seri sonrası nişana döner"
    ],
    "apk": "",
    "tabanlar": {
@@ -78,6 +83,11 @@
        "ad": "yama-win-1.15.0-1.16.0-568978a5.pck",
        "boyut": 222768,
        "sha256": "568978a5374620670887efb495c4fc7b9f89bd40a428e04e0beda1da019bb08d"
+      },
+      {
+       "ad": "yama-win-1.16.0-1.16.1-12a6692e.pck",
+       "boyut": 152244,
+       "sha256": "12a6692e964626ffd8f7e62a8a843932dd2bd98b42755df9ef5c238f26ef2d0f"
       }
      ]
     }
