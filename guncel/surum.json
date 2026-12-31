@@ -1,10 +1,10 @@
 {
  "bicim": 1,
- "surum": "1.16.1",
+ "surum": "1.16.2",
  "notlar": [
-  "İkmal dolaplarının arkası artık boş değil: gerçek metal arka duvar eklendi",
-  "Pencereden içeri girilir: camsız pencerenin önünde Zıpla ya da el düğmesine dokun",
-  "Komando silahı daha sağlam tutar: duvar dibinde namlu kalkar, koşarken daha az sallanır, seri sonrası nişana döner"
+  "Oyunun yeni adı: V.E.X.L. (Vector Extraction & X-fil Logistics)",
+  "Menü, ayarlar, duraklatma, sonuç, oda ve düğme düzenleme ekranları yeni ada göre düzenlendi",
+  "İkmal dolaplarının arkası artık boş değil: gerçek metal arka duvar eklendi"
  ],
  "apk": "",
  "tabanlar": {
@@ -41,17 +41,22 @@
      "ad": "yama-1.16.0-1.16.1-12a6692e.pck",
      "boyut": 152244,
      "sha256": "12a6692e964626ffd8f7e62a8a843932dd2bd98b42755df9ef5c238f26ef2d0f"
+    },
+    {
+     "ad": "yama-1.16.1-1.16.2-c5b3a0af.pck",
+     "boyut": 1609496,
+     "sha256": "c5b3a0afb0a4a975d660144feae019ed9771b31eaa3c574cb054e2689328ce42"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.16.1",
+   "surum": "1.16.2",
    "notlar": [
-    "İkmal dolaplarının arkası artık boş değil: gerçek metal arka duvar eklendi",
-    "Pencereden içeri girilir: camsız pencerenin önünde Boşluk ya da E",
-    "Komando silahı daha sağlam tutar: duvar dibinde namlu kalkar, koşarken daha az sallanır, seri sonrası nişana döner"
+    "Oyunun yeni adı: V.E.X.L. (Vector Extraction & X-fil Logistics)",
+    "Menü, ayarlar, duraklatma, sonuç, oda ve düğme düzenleme ekranları yeni ada göre düzenlendi",
+    "İkmal dolaplarının arkası artık boş değil: gerçek metal arka duvar eklendi"
    ],
    "apk": "",
    "tabanlar": {
@@ -88,6 +93,11 @@
        "ad": "yama-win-1.16.0-1.16.1-12a6692e.pck",
        "boyut": 152244,
        "sha256": "12a6692e964626ffd8f7e62a8a843932dd2bd98b42755df9ef5c238f26ef2d0f"
+      },
+      {
+       "ad": "yama-win-1.16.1-1.16.2-dc13eda1.pck",
+       "boyut": 1609496,
+       "sha256": "dc13eda100d535cc541cba151c135f4683ac0ac7e1974341f291cc69f825c177"
       }
      ]
     }
