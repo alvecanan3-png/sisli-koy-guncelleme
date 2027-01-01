@@ -1,11 +1,11 @@
 {
  "bicim": 1,
- "surum": "1.18.0",
+ "surum": "1.19.0",
  "notlar": [
-  "Tabanca yenilendi: iki elle, başparmaklar önde gerçek tutuş; sürgü, tepme, yere düşen boş kovan, tüten namlu ve gerçek kayıttan sesler",
-  "Komando insan gibi hareket eder: eklemler ters kırılmaz, dönüşte önce baş döner, duruşta gövde ağırlığıyla oturur, ayaklar basamağa basar",
-  "Tırmanma geldi: konteyner boyuna kadar her şeye çıkılır; silah önce üste bırakılır, çıkınca geri alınır. Alçak engeller ve pencereler akıcı aşılır",
-  "Yeni iğne: kapağı çevrilen, uyluğa vurulup başparmakla basılan oto enjektör"
+  "Ayak sesleri baştan: gerçek bot kayıtları; beton, metal, tahta, toprak, çamur, çakıl, çim ve kum ayrı duyulur, koşarken değişir",
+  "Kulaklıkta 360° ses: ayak sesinin, silahın ve dronun sağdan, soldan, arkadan ya da alttan geldiği anlaşılır",
+  "Cihazın kendi uzamsal sesi (Dolby Atmos ve benzeri) açıksa oyun ona uyar; kulaklık takılıp çıkınca ses kendiliğinden ayarlanır",
+  "Ayarlar > Ses bölümü: ses profili, Bluetooth durumu ve Sesi dene düğmesi"
  ],
  "apk": "",
  "tabanlar": {
@@ -52,18 +52,23 @@
      "ad": "yama-1.16.2-1.18.0-36f67f63.pck",
      "boyut": 7226444,
      "sha256": "36f67f6393555edb09f50d8ab6b87e7822f43426a975405c02a91a383b106a48"
+    },
+    {
+     "ad": "yama-1.18.0-1.19.0-557f0fa3.pck",
+     "boyut": 3814284,
+     "sha256": "557f0fa342613e95b9549d7dceee645952c234d9202b5425d7b55cc9dfcffc0a"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.18.0",
+   "surum": "1.19.0",
    "notlar": [
-    "Tabanca yenilendi: iki elle, başparmaklar önde gerçek tutuş; sürgü, tepme, yere düşen boş kovan, tüten namlu ve gerçek kayıttan sesler",
-    "Komando insan gibi hareket eder: eklemler ters kırılmaz, dönüşte önce baş döner, duruşta gövde ağırlığıyla oturur, ayaklar basamağa basar",
-    "Tırmanma geldi: konteyner boyuna kadar her şeye çıkılır; silah önce üste bırakılır, çıkınca geri alınır. Alçak engeller ve pencereler akıcı aşılır",
-    "Yeni iğne: kapağı çevrilen, uyluğa vurulup başparmakla basılan oto enjektör"
+    "Ayak sesleri baştan: gerçek bot kayıtları; beton, metal, tahta, toprak, çamur, çakıl, çim ve kum ayrı duyulur, koşarken değişir",
+    "Kulaklıkta 360° ses: ayak sesinin, silahın ve dronun sağdan, soldan, arkadan ya da alttan geldiği anlaşılır",
+    "Cihazın kendi uzamsal sesi (Dolby Atmos ve benzeri) açıksa oyun ona uyar; kulaklık takılıp çıkınca ses kendiliğinden ayarlanır",
+    "Ayarlar > Ses bölümü: ses profili, Bluetooth durumu ve Sesi dene düğmesi"
    ],
    "apk": "",
    "tabanlar": {
@@ -110,6 +115,11 @@
        "ad": "yama-win-1.16.2-1.18.0-c1a87de6.pck",
        "boyut": 7226444,
        "sha256": "c1a87de6a86199f0b57914fc83d86a4f640ef7303a463e6638fdab5450818df0"
+      },
+      {
+       "ad": "yama-win-1.18.0-1.19.0-557f0fa3.pck",
+       "boyut": 3814284,
+       "sha256": "557f0fa342613e95b9549d7dceee645952c234d9202b5425d7b55cc9dfcffc0a"
       }
      ]
     }
