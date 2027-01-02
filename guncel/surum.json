@@ -1,12 +1,9 @@
 {
  "bicim": 1,
- "surum": "1.22.0",
+ "surum": "1.23.0",
  "notlar": [
-  "Oyuna ilk girişte bir kez oyuncu adı sorulur, adın lobide ve çevrimiçi oyunda görünür. Ayarlar > Oyun'dan değiştirebilirsin; bir adı yalnız bir kişi kullanabilir",
-  "Tek komando var, o da sensin. Lobide tüfeği askısında tutarak bekler, tabancası uyluğundaki kılıfta durur",
-  "Kıyafetteki basit parçaların yerine gerçek askeri donanım geldi: yelek, şarjör cepleri, telsiz, ilk yardım çantası, kemer, kılıf, dizlik, dirseklik ve bot",
-  "İkmal dolabı artık kendi kendine kapanmaz. İşin bitince karakter kapakları iki eliyle kapatır",
-  "Bluetooth kulaklık takınca tanınır, adı ekranda yazar, ses ona göre ayarlanır"
+  "Ayarlar > Ses'te her ses ayrı ayarlanır: silah sesi, patlama efekti, ayak sesi, genel oyun sesi. Kaydırıcıyı bırakınca o sesten bir örnek duyarsın",
+  "Ayarlar > Görüntü > Kare hızı sınırına 90 FPS eklendi. 90 ve Sınırsız seçilince oyun, 90 ya da 120 Hz ekrandan yüksek hızı kendisi ister; cihazın ayarı 60 Hz'te tutuyorsa sana söyler ve o ayarı açar"
  ],
  "apk": "",
  "tabanlar": {
@@ -78,19 +75,21 @@
      "ad": "yama-1.21.1-1.22.0-29619599.pck",
      "boyut": 85143928,
      "sha256": "296195992a294e146d2c8af4f91d71da181fcf7f2b8dd12a938b356cba80c7e5"
+    },
+    {
+     "ad": "yama-1.22.0-1.23.0-f815c2ac.pck",
+     "boyut": 152760,
+     "sha256": "f815c2ac0a4c231b1a9ce048cfc2521a8c3260564d9ea39f7fe7423b40bb78e0"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.22.0",
+   "surum": "1.23.0",
    "notlar": [
-    "Oyuna ilk girişte bir kez oyuncu adı sorulur, adın lobide ve çevrimiçi oyunda görünür. Ayarlar > Oyun'dan değiştirebilirsin; bir adı yalnız bir kişi kullanabilir",
-    "Tek komando var, o da sensin. Lobide tüfeği askısında tutarak bekler, tabancası uyluğundaki kılıfta durur",
-    "Kıyafetteki basit parçaların yerine gerçek askeri donanım geldi: yelek, şarjör cepleri, telsiz, ilk yardım çantası, kemer, kılıf, dizlik, dirseklik ve bot",
-    "İkmal dolabı artık kendi kendine kapanmaz. İşin bitince karakter kapakları iki eliyle kapatır",
-    "Bluetooth kulaklık takınca tanınır, adı ekranda yazar, ses ona göre ayarlanır"
+    "Ayarlar > Ses'te her ses ayrı ayarlanır: silah sesi, patlama efekti, ayak sesi, genel oyun sesi. Kaydırıcıyı bırakınca o sesten bir örnek duyarsın",
+    "Ayarlar > Görüntü > Kare hızı sınırına 90 FPS eklendi. 90 ve Sınırsız seçilince oyun, 90 ya da 120 Hz ekrandan yüksek hızı kendisi ister; cihazın ayarı 60 Hz'te tutuyorsa sana söyler ve o ayarı açar"
    ],
    "apk": "",
    "tabanlar": {
@@ -162,6 +161,11 @@
        "ad": "yama-win-1.21.1-1.22.0-73f2b862.pck",
        "boyut": 104018928,
        "sha256": "73f2b862eeeeddb8331e50f90ab4b4c1e27b190b2a85bdc482e74c0b949a1ed4"
+      },
+      {
+       "ad": "yama-win-1.22.0-1.23.0-f815c2ac.pck",
+       "boyut": 152760,
+       "sha256": "f815c2ac0a4c231b1a9ce048cfc2521a8c3260564d9ea39f7fe7423b40bb78e0"
       }
      ]
     }
