@@ -1,11 +1,12 @@
 {
  "bicim": 1,
- "surum": "1.21.1",
+ "surum": "1.22.0",
  "notlar": [
-  "AK-47'nin namlusunda gerçek bir taktik fener: çentikli ağız, soğutma kanatları, tırtıllı gövde, iki cıvatalı kelepçe, kundağa uzanan kablo ve basmalı tuş",
-  "Işık artık fenerin merceğinden çıkıyor: yürürken, koşarken, geri tepmede, nişanda ve şarjör değiştirirken silah nereye bakarsa oraya dönüyor",
-  "Feneri açıp kapatırken sol başparmak tuşa basıyor",
-  "Arkadaşlarının tüfeğinde de aynı fener var; karşıdan bakınca göz kamaştırması daha gerçekçi"
+  "Oyuna ilk girişte bir kez oyuncu adı sorulur, adın lobide ve çevrimiçi oyunda görünür. Ayarlar > Oyun'dan değiştirebilirsin; bir adı yalnız bir kişi kullanabilir",
+  "Tek komando var, o da sensin. Lobide tüfeği askısında tutarak bekler, tabancası uyluğundaki kılıfta durur",
+  "Kıyafetteki basit parçaların yerine gerçek askeri donanım geldi: yelek, şarjör cepleri, telsiz, ilk yardım çantası, kemer, kılıf, dizlik, dirseklik ve bot",
+  "İkmal dolabı artık kendi kendine kapanmaz. İşin bitince karakter kapakları iki eliyle kapatır",
+  "Bluetooth kulaklık takınca tanınır, adı ekranda yazar, ses ona göre ayarlanır"
  ],
  "apk": "",
  "tabanlar": {
@@ -72,18 +73,24 @@
      "ad": "yama-1.21.0-1.21.1-da48da74.pck",
      "boyut": 3962196,
      "sha256": "da48da74b27cdcb1e64620d1d370446d2a3a8a41a5ba6a3bc597c176cacf1b56"
+    },
+    {
+     "ad": "yama-1.21.1-1.22.0-29619599.pck",
+     "boyut": 85143928,
+     "sha256": "296195992a294e146d2c8af4f91d71da181fcf7f2b8dd12a938b356cba80c7e5"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.21.1",
+   "surum": "1.22.0",
    "notlar": [
-    "AK-47'nin namlusunda gerçek bir taktik fener: çentikli ağız, soğutma kanatları, tırtıllı gövde, iki cıvatalı kelepçe, kundağa uzanan kablo ve basmalı tuş",
-    "Işık artık fenerin merceğinden çıkıyor: yürürken, koşarken, geri tepmede, nişanda ve şarjör değiştirirken silah nereye bakarsa oraya dönüyor",
-    "Feneri açıp kapatırken sol başparmak tuşa basıyor",
-    "Arkadaşlarının tüfeğinde de aynı fener var; karşıdan bakınca göz kamaştırması daha gerçekçi"
+    "Oyuna ilk girişte bir kez oyuncu adı sorulur, adın lobide ve çevrimiçi oyunda görünür. Ayarlar > Oyun'dan değiştirebilirsin; bir adı yalnız bir kişi kullanabilir",
+    "Tek komando var, o da sensin. Lobide tüfeği askısında tutarak bekler, tabancası uyluğundaki kılıfta durur",
+    "Kıyafetteki basit parçaların yerine gerçek askeri donanım geldi: yelek, şarjör cepleri, telsiz, ilk yardım çantası, kemer, kılıf, dizlik, dirseklik ve bot",
+    "İkmal dolabı artık kendi kendine kapanmaz. İşin bitince karakter kapakları iki eliyle kapatır",
+    "Bluetooth kulaklık takınca tanınır, adı ekranda yazar, ses ona göre ayarlanır"
    ],
    "apk": "",
    "tabanlar": {
@@ -150,6 +157,11 @@
        "ad": "yama-win-1.21.0-1.21.1-39344bba.pck",
        "boyut": 3962196,
        "sha256": "39344bba821900920e27e24af9ed681bf0ae615fad3f14f1fe78c71a7325943c"
+      },
+      {
+       "ad": "yama-win-1.21.1-1.22.0-73f2b862.pck",
+       "boyut": 104018928,
+       "sha256": "73f2b862eeeeddb8331e50f90ab4b4c1e27b190b2a85bdc482e74c0b949a1ed4"
       }
      ]
     }
