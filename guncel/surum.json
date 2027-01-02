@@ -1,11 +1,11 @@
 {
  "bicim": 1,
- "surum": "1.19.0",
+ "surum": "1.20.0",
  "notlar": [
-  "Ayak sesleri baştan: gerçek bot kayıtları; beton, metal, tahta, toprak, çamur, çakıl, çim ve kum ayrı duyulur, koşarken değişir",
-  "Kulaklıkta 360° ses: ayak sesinin, silahın ve dronun sağdan, soldan, arkadan ya da alttan geldiği anlaşılır",
-  "Cihazın kendi uzamsal sesi (Dolby Atmos ve benzeri) açıksa oyun ona uyar; kulaklık takılıp çıkınca ses kendiliğinden ayarlanır",
-  "Ayarlar > Ses bölümü: ses profili, Bluetooth durumu ve Sesi dene düğmesi"
+  "Ana menü baştan: keskin taktik görünüm, yağmurun altında canlı komando, akıcı geçişler, tek dokunuşla Tekrar Başlat",
+  "Operasyon ve Teçhizat ekranları: mod, zorluk, komando ve ilk silahın hatırlanır; ayarlar sekmeli",
+  "Komandonun kıyafeti sert, mat kumaş: cep, kılıf ve kayışlar koşarken ve dururken ağırlığıyla tepki verir; omuzda V.E.X.L. arması",
+  "İğne basarken kol ve bacakta görünen boşluk kapatıldı"
  ],
  "apk": "",
  "tabanlar": {
@@ -57,18 +57,23 @@
      "ad": "yama-1.18.0-1.19.0-557f0fa3.pck",
      "boyut": 3814284,
      "sha256": "557f0fa342613e95b9549d7dceee645952c234d9202b5425d7b55cc9dfcffc0a"
+    },
+    {
+     "ad": "yama-1.19.0-1.20.0-9a5b66d6.pck",
+     "boyut": 68257428,
+     "sha256": "9a5b66d61bd255fcd812685b5459c391819d1df1693f4543201135fd3bb71705"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.19.0",
+   "surum": "1.20.0",
    "notlar": [
-    "Ayak sesleri baştan: gerçek bot kayıtları; beton, metal, tahta, toprak, çamur, çakıl, çim ve kum ayrı duyulur, koşarken değişir",
-    "Kulaklıkta 360° ses: ayak sesinin, silahın ve dronun sağdan, soldan, arkadan ya da alttan geldiği anlaşılır",
-    "Cihazın kendi uzamsal sesi (Dolby Atmos ve benzeri) açıksa oyun ona uyar; kulaklık takılıp çıkınca ses kendiliğinden ayarlanır",
-    "Ayarlar > Ses bölümü: ses profili, Bluetooth durumu ve Sesi dene düğmesi"
+    "Ana menü baştan: keskin taktik görünüm, yağmurun altında canlı komando, akıcı geçişler, tek dokunuşla Tekrar Başlat",
+    "Operasyon ve Teçhizat ekranları: mod, zorluk, komando ve ilk silahın hatırlanır; ayarlar sekmeli",
+    "Komandonun kıyafeti sert, mat kumaş: cep, kılıf ve kayışlar koşarken ve dururken ağırlığıyla tepki verir; omuzda V.E.X.L. arması",
+    "İğne basarken kol ve bacakta görünen boşluk kapatıldı"
    ],
    "apk": "",
    "tabanlar": {
@@ -120,6 +125,11 @@
        "ad": "yama-win-1.18.0-1.19.0-557f0fa3.pck",
        "boyut": 3814284,
        "sha256": "557f0fa342613e95b9549d7dceee645952c234d9202b5425d7b55cc9dfcffc0a"
+      },
+      {
+       "ad": "yama-win-1.19.0-1.20.0-75ad3042.pck",
+       "boyut": 83637684,
+       "sha256": "75ad30428556bc60bd0dac1f9a984884384501ac87c4374edd2e1d09367450b1"
       }
      ]
     }
