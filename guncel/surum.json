@@ -1,11 +1,12 @@
 {
  "bicim": 1,
- "surum": "1.20.0",
+ "surum": "1.21.0",
  "notlar": [
-  "Ana menü baştan: keskin taktik görünüm, yağmurun altında canlı komando, akıcı geçişler, tek dokunuşla Tekrar Başlat",
-  "Operasyon ve Teçhizat ekranları: mod, zorluk, komando ve ilk silahın hatırlanır; ayarlar sekmeli",
-  "Komandonun kıyafeti sert, mat kumaş: cep, kılıf ve kayışlar koşarken ve dururken ağırlığıyla tepki verir; omuzda V.E.X.L. arması",
-  "İğne basarken kol ve bacakta görünen boşluk kapatıldı"
+  "Yeni mod HANGAR BASKINI: iki takım, iki kapalı hangar, iki güç kaynağı; raundlu, 3 raund kazanan maçı alır",
+  "Hangarın tek girişi askeri bilgisayarlı ağır kapı: rakibin kapısını takımının anahtarı açar, anahtarı tak ve 5 saniyelik taramayı koru",
+  "Anahtar taşıyıcısı düşerse yerde kalan teçhizatı aranır, anahtar arayana geçer; anahtarın nerede olduğu göstergede yazar",
+  "Üst ararken yakından: son vuruşun geldiği yerde kumaşta leke, zeminde ağır ağır yayılan iz (suda daha çabuk, betonda yavaş)",
+  "Arkadaşlarınla odada 2-8 oyuncu, tek başına robotlara karşı alıştırma"
  ],
  "apk": "",
  "tabanlar": {
@@ -62,18 +63,24 @@
      "ad": "yama-1.19.0-1.20.0-9a5b66d6.pck",
      "boyut": 68257428,
      "sha256": "9a5b66d61bd255fcd812685b5459c391819d1df1693f4543201135fd3bb71705"
+    },
+    {
+     "ad": "yama-1.20.0-1.21.0-85afaab5.pck",
+     "boyut": 8377420,
+     "sha256": "85afaab51cad01e2df2fdc5f047cc81724f14fb48b4e8edb345facc9fbd9f1a0"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.20.0",
+   "surum": "1.21.0",
    "notlar": [
-    "Ana menü baştan: keskin taktik görünüm, yağmurun altında canlı komando, akıcı geçişler, tek dokunuşla Tekrar Başlat",
-    "Operasyon ve Teçhizat ekranları: mod, zorluk, komando ve ilk silahın hatırlanır; ayarlar sekmeli",
-    "Komandonun kıyafeti sert, mat kumaş: cep, kılıf ve kayışlar koşarken ve dururken ağırlığıyla tepki verir; omuzda V.E.X.L. arması",
-    "İğne basarken kol ve bacakta görünen boşluk kapatıldı"
+    "Yeni mod HANGAR BASKINI: iki takım, iki kapalı hangar, iki güç kaynağı; raundlu, 3 raund kazanan maçı alır",
+    "Hangarın tek girişi askeri bilgisayarlı ağır kapı: rakibin kapısını takımının anahtarı açar, anahtarı tak ve 5 saniyelik taramayı koru",
+    "Anahtar taşıyıcısı düşerse yerde kalan teçhizatı aranır, anahtar arayana geçer; anahtarın nerede olduğu göstergede yazar",
+    "Üst ararken yakından: son vuruşun geldiği yerde kumaşta leke, zeminde ağır ağır yayılan iz (suda daha çabuk, betonda yavaş)",
+    "Arkadaşlarınla odada 2-8 oyuncu, tek başına robotlara karşı alıştırma"
    ],
    "apk": "",
    "tabanlar": {
@@ -130,6 +137,11 @@
        "ad": "yama-win-1.19.0-1.20.0-75ad3042.pck",
        "boyut": 83637684,
        "sha256": "75ad30428556bc60bd0dac1f9a984884384501ac87c4374edd2e1d09367450b1"
+      },
+      {
+       "ad": "yama-win-1.20.0-1.21.0-e74ca4e2.pck",
+       "boyut": 8377420,
+       "sha256": "e74ca4e25769981c8638abe9e4e9f3bdcc09a2700cecef05ae7279b9a65e4d6e"
       }
      ]
     }
