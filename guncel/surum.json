@@ -1,12 +1,11 @@
 {
  "bicim": 1,
- "surum": "1.21.0",
+ "surum": "1.21.1",
  "notlar": [
-  "Yeni mod HANGAR BASKINI: iki takım, iki kapalı hangar, iki güç kaynağı; raundlu, 3 raund kazanan maçı alır",
-  "Hangarın tek girişi askeri bilgisayarlı ağır kapı: rakibin kapısını takımının anahtarı açar, anahtarı tak ve 5 saniyelik taramayı koru",
-  "Anahtar taşıyıcısı düşerse yerde kalan teçhizatı aranır, anahtar arayana geçer; anahtarın nerede olduğu göstergede yazar",
-  "Üst ararken yakından: son vuruşun geldiği yerde kumaşta leke, zeminde ağır ağır yayılan iz (suda daha çabuk, betonda yavaş)",
-  "Arkadaşlarınla odada 2-8 oyuncu, tek başına robotlara karşı alıştırma"
+  "AK-47'nin namlusunda gerçek bir taktik fener: çentikli ağız, soğutma kanatları, tırtıllı gövde, iki cıvatalı kelepçe, kundağa uzanan kablo ve basmalı tuş",
+  "Işık artık fenerin merceğinden çıkıyor: yürürken, koşarken, geri tepmede, nişanda ve şarjör değiştirirken silah nereye bakarsa oraya dönüyor",
+  "Feneri açıp kapatırken sol başparmak tuşa basıyor",
+  "Arkadaşlarının tüfeğinde de aynı fener var; karşıdan bakınca göz kamaştırması daha gerçekçi"
  ],
  "apk": "",
  "tabanlar": {
@@ -68,19 +67,23 @@
      "ad": "yama-1.20.0-1.21.0-85afaab5.pck",
      "boyut": 8377420,
      "sha256": "85afaab51cad01e2df2fdc5f047cc81724f14fb48b4e8edb345facc9fbd9f1a0"
+    },
+    {
+     "ad": "yama-1.21.0-1.21.1-da48da74.pck",
+     "boyut": 3962196,
+     "sha256": "da48da74b27cdcb1e64620d1d370446d2a3a8a41a5ba6a3bc597c176cacf1b56"
     }
    ]
   }
  },
  "platformlar": {
   "windows": {
-   "surum": "1.21.0",
+   "surum": "1.21.1",
    "notlar": [
-    "Yeni mod HANGAR BASKINI: iki takım, iki kapalı hangar, iki güç kaynağı; raundlu, 3 raund kazanan maçı alır",
-    "Hangarın tek girişi askeri bilgisayarlı ağır kapı: rakibin kapısını takımının anahtarı açar, anahtarı tak ve 5 saniyelik taramayı koru",
-    "Anahtar taşıyıcısı düşerse yerde kalan teçhizatı aranır, anahtar arayana geçer; anahtarın nerede olduğu göstergede yazar",
-    "Üst ararken yakından: son vuruşun geldiği yerde kumaşta leke, zeminde ağır ağır yayılan iz (suda daha çabuk, betonda yavaş)",
-    "Arkadaşlarınla odada 2-8 oyuncu, tek başına robotlara karşı alıştırma"
+    "AK-47'nin namlusunda gerçek bir taktik fener: çentikli ağız, soğutma kanatları, tırtıllı gövde, iki cıvatalı kelepçe, kundağa uzanan kablo ve basmalı tuş",
+    "Işık artık fenerin merceğinden çıkıyor: yürürken, koşarken, geri tepmede, nişanda ve şarjör değiştirirken silah nereye bakarsa oraya dönüyor",
+    "Feneri açıp kapatırken sol başparmak tuşa basıyor",
+    "Arkadaşlarının tüfeğinde de aynı fener var; karşıdan bakınca göz kamaştırması daha gerçekçi"
    ],
    "apk": "",
    "tabanlar": {
@@ -142,6 +145,11 @@
        "ad": "yama-win-1.20.0-1.21.0-e74ca4e2.pck",
        "boyut": 8377420,
        "sha256": "e74ca4e25769981c8638abe9e4e9f3bdcc09a2700cecef05ae7279b9a65e4d6e"
+      },
+      {
+       "ad": "yama-win-1.21.0-1.21.1-39344bba.pck",
+       "boyut": 3962196,
+       "sha256": "39344bba821900920e27e24af9ed681bf0ae615fad3f14f1fe78c71a7325943c"
       }
      ]
     }
